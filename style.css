@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+  background:ghostwhite;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  width: 350px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+  overflow: hidden;
+  position: relative;
+  text-align: center;
+}
+
+/* HEADER AZUL */
+.card-header {
+  height: 120px;
+  background: linear-gradient(135deg, #4a74e8, #3f6de0);
+}
+
+/* FOTO */
+.profile-img {
+  position: absolute;
+  top: 60px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.profile-img img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 5px solid #fff;
+  object-fit: cover;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* BODY */
+.card-body {
+  padding: 80px 25px 25px;
+}
+
+.card-body h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+}
+
+.card-body p {
+  font-size: 14px;
+  color: #777;
+  margin-top: 5px;
+  margin-bottom: 20px;
+}
+
+/* SOCIAL ICONS */
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.icon:hover {
+  transform: translateY(-4px);
+}
+
+.fb { background: #3b5998; }
+.tw { background: #1da1f2; }
+.ig { background: #e1306c; }
+.yt { background: #ff0000; }
+
+/* BOTÕES */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.btn {
+  padding: 10px 20px;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.primary {
+  background: linear-gradient(135deg, #4a74e8, #3f6de0);
+  color: #fff;
+}
+
+.secondary {
+  background: linear-gradient(135deg, #4a74e8, #3f6de0);
+  color: #fff;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* STATS */
+.stats {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #eee;
+  padding-top: 15px;
+  font-size: 14px;
+  color: #555;
+}
+
+.stats div {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 33%;
+  justify-content: center;
+}
+
+.stats div:not(:last-child) {
+  border-right: 1px solid #eee;
+}
